@@ -5,3 +5,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends unzip libzip-de
     && docker-php-ext-install -j4 gd ftp exif zip \
     && rm -rf /var/lib/apt/lists/*
 COPY --from=composer /usr/bin/composer /usr/local/bin/composer
+RUN apt-get update && apt-get install -y --no-install-recommends libmagickwand-dev \
+    && curl -fsSL --retry 3 https://pecl.php.net/get/imagick-3.8.1.tgz -o /tmp/imagick.tgz \
+    && echo "3a3587c0a524c17d0dad9673a160b90cd776e836838474e173b549ed864352ee  /tmp/imagick.tgz" | sha256sum --check \
+    && mkdir /tmp/imagick && tar -xzf /tmp/imagick.tgz --strip-components=1 -C /tmp/imagick \
+    && cd /tmp/imagick && phpize && ./configure && make -j4 && make install && docker-php-ext-enable imagick \
+    && cd / && rm -rf /tmp/imagick* /var/lib/apt/lists/*
