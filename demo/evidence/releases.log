@@ -1,0 +1,64 @@
+3.7.7 9c37680a87358e5f0cf33dffc4909246deca327f /work/vendor/doctrine/orm/src/UnitOfWork.php
+125 other locked packages unchanged
+8.4.27 Linux x86_64
+Composer version 2.11.3 2026-11-24 10:14:18
+PHP version 8.4.27 (/usr/local/bin/php)
+Run the "diagnose" command to get more detailed diagnostics output.
+14d99e9e674b2b35df0da9d514a1e9ffc9b9649b1567d2d748318261d6c5c42b  tests/Filesystem/Doctrine/EventListener/Entity1NodeLifecycleListenerTest.php
+06fe2101094dfb4fc809c6543f8d0aded348127f7d4bce3a2a1b8a242575642f  tests/Filesystem/Doctrine/EventListener/NodeLifecycleListenerTestCase.php
+d0eb06575b3b1b2f2b15296ae49c4596527ec590e693702f2ba9e5544ac2a0b4  tests/Fixtures/files/metadata.jpg
+25c5b5b60f0d59b1846d0da2db49436bc2ad2998acc002a1fb5f2cb3babb601e  src/Filesystem/Doctrine/Types/JsonType.php
+3741382b09de44a462dc433eaae23edcd1cdccf3184977f3feff2df2ed9772d7  vendor/doctrine/orm/src/UnitOfWork.php
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+Testing Zenstruck\Tests\Filesystem\Doctrine\EventListener\Entity1NodeLifecycleListenerTest
+.                                                                   1 / 1 (100%)
+
+Time: 00:00.592, Memory: 53.50 MB
+
+OK (1 test, 9 assertions)
+
+Remaining indirect deprecation notices (50)
+Composer could not detect the root package (zenstruck/filesystem) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+Loading composer repositories with package information
+Updating dependencies
+Lock file operations: 0 installs, 1 update, 0 removals
+  - Upgrading doctrine/orm (3.7.7 => 3.8.0)
+Writing lock file
+3.8.0 243f25157055d553da52d7c4bbe73c4623dadc61 /work/vendor/doctrine/orm/src/UnitOfWork.php
+125 other locked packages unchanged
+8.4.27 Linux x86_64
+Composer version 2.11.3 2026-11-24 10:14:18
+PHP version 8.4.27 (/usr/local/bin/php)
+Run the "diagnose" command to get more detailed diagnostics output.
+14d99e9e674b2b35df0da9d514a1e9ffc9b9649b1567d2d748318261d6c5c42b  tests/Filesystem/Doctrine/EventListener/Entity1NodeLifecycleListenerTest.php
+06fe2101094dfb4fc809c6543f8d0aded348127f7d4bce3a2a1b8a242575642f  tests/Filesystem/Doctrine/EventListener/NodeLifecycleListenerTestCase.php
+d0eb06575b3b1b2f2b15296ae49c4596527ec590e693702f2ba9e5544ac2a0b4  tests/Fixtures/files/metadata.jpg
+25c5b5b60f0d59b1846d0da2db49436bc2ad2998acc002a1fb5f2cb3babb601e  src/Filesystem/Doctrine/Types/JsonType.php
+6a5a89dff6a37bc3d7ae1254c9754adc737570c25f297eb36274f58d2918fca9  vendor/doctrine/orm/src/UnitOfWork.php
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+Testing Zenstruck\Tests\Filesystem\Doctrine\EventListener\Entity1NodeLifecycleListenerTest
+E                                                                   1 / 1 (100%)
+
+Time: 00:00.648, Memory: 53.50 MB
+
+There was 1 error:
+
+1) Zenstruck\Tests\Filesystem\Doctrine\EventListener\Entity1NodeLifecycleListenerTest::files_deleted_on_change with data set "metadata" (4)
+Doctrine\DBAL\Types\Exception\InvalidType: Could not convert PHP value of type Zenstruck\Filesystem\Node\File\LazyFile to type Zenstruck\Filesystem\Node\File\SerializableFile. Expected one of the following types: Zenstruck\Filesystem\Node\File\SerializableFile, null.
+
+/work/vendor/doctrine/dbal/src/Types/Exception/InvalidType.php:49
+/work/src/Filesystem/Doctrine/Types/JsonType.php:54
+/work/vendor/doctrine/orm/src/UnitOfWork.php:1179
+/work/vendor/doctrine/orm/src/UnitOfWork.php:742
+/work/vendor/doctrine/orm/src/UnitOfWork.php:907
+/work/vendor/doctrine/orm/src/UnitOfWork.php:391
+/work/vendor/doctrine/orm/src/EntityManager.php:270
+/work/tests/Filesystem/Doctrine/DoctrineTestCase.php:39
+/work/tests/Filesystem/Doctrine/EventListener/NodeLifecycleListenerTestCase.php:95
+
+ERRORS!
+Tests: 1, Assertions: 4, Errors: 1.
+
+Remaining indirect deprecation notices (10)
